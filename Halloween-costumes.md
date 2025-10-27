@@ -1,0 +1,4 @@
+Vampiro
+Pirata
+Soldado
+Bruja
