@@ -1,4 +1,4 @@
-Vampiro
-Pirata
-Soldado
+Vampiro,
+Pirata,
+Soldado,
 Bruja
